@@ -1,0 +1,1 @@
+INDEXING_QUEUE_NAME = "indexing"
